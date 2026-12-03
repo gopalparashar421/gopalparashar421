@@ -55,6 +55,7 @@ Senior Software Engineer with 5+ years of experience designing, developing, and 
 | [**TradingView awesome-list**](https://github.com/tradingview/awesome-tradingview/pull/26) | Approved contribution to official TradingView repo |
 | [**lightweight-charts**](https://github.com/tradingview/lightweight-charts/pull/2088) | Agent skills for the TypeScript package |
 | [**Flet WebAuth**](https://github.com/flet-dev/flet/pull/7133) | OAuth + PKCE auth service for Flet |
+| [**Dokploy**](https://github.com/Dokploy/dokploy/pull/6182) | Hostinger DNS Support |
 | [**Trail-Code**](https://github.com/trailhq/Trail-Code/pull/831) | Solo mode contribution |
 | **QuantConsole** | Autonomous trading system with real-time portfolio management |
 

@@ -39,9 +39,9 @@ Senior Software Engineer with 5+ years of experience designing, developing, and 
 
 | Project | Focus |
 |--------|--------|
-| **Internal AI Chatbot & Analytics** | Django/DRF + React chatbot with OpenAI, PostgreSQL, Grafana monitoring |
-| **Enterprise GenAI Tax Analysis** | Azure OpenAI + LangChain RAG/KAG for tax document insight |
-| **AI-native HR-tech Platform** | FastAPI + LangGraph agents, Claude API, Docker |
+| **AI Powered Warehouse Management System** | FastAPI + React chatbot with OpenAI, LangGraph, PostgreSQL, Grafana monitoring |
+| **Enterprise GenAI Tax Analysis** | Azure OpenAI + LangGraph RAG/KAG for US tax document insight |
+| **AI-native HR-tech Platform** | FastAPI + LangGraph agents, Claude API, Docker, Azure |
 
 ---
 
@@ -49,15 +49,16 @@ Senior Software Engineer with 5+ years of experience designing, developing, and 
 
 | Project | Description |
 |--------|-------------|
-| [**lightweight-charts-python**](https://github.com/gopalparashar421/lightweight-charts-python) | Maintained fork — version lift & new features |
+| [**lightweight-charts-python**](https://pypi.org/project/python-lightweight-charts/) | Maintained fork — version lift & new features |
+| [**knowledge-base-mcp-server**](https://pypi.org/project/knowledge-base-mcp-server/) | Personal KB for your coding agents to ingest pdfs and YouTube |
 | [**pandas_ta**](https://github.com/gopalparashar421/pandas_ta) | Maintained fork — Pandas lift, optimizations, streaming |
 | [**agent-skills**](https://github.com/gopalparashar421/agent-skills) | Curated skills for Spec Driven Development |
 | [**TradingView awesome-list**](https://github.com/tradingview/awesome-tradingview/pull/26) | Approved contribution to official TradingView repo |
-| [**lightweight-charts**](https://github.com/tradingview/lightweight-charts/pull/2088) | Agent skills for the TypeScript package |
+| [**lightweight-charts**](https://github.com/tradingview/lightweight-charts/pull/2088) | Agent skills for TypeScript package |
 | [**Flet WebAuth**](https://github.com/flet-dev/flet/pull/7133) | OAuth + PKCE auth service for Flet |
 | [**Dokploy**](https://github.com/Dokploy/dokploy/pull/6182) | Hostinger DNS Support |
 | [**Trail-Code**](https://github.com/trailhq/Trail-Code/pull/831) | Solo mode contribution |
-| **QuantConsole** | Autonomous trading system with real-time portfolio management |
+| **QuantConsole** | Autonomous trading system using DL and RL with real-time portfolio management |
 
 ---
 

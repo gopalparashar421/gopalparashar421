@@ -52,6 +52,7 @@ Senior Software Engineer with 5+ years of experience designing, developing, and 
 | [**lightweight-charts-python**](https://pypi.org/project/python-lightweight-charts/) | Maintained fork — version lift & new features |
 | [**knowledge-base-mcp-server**](https://pypi.org/project/knowledge-base-mcp-server/) | Personal KB for your coding agents to ingest pdfs and YouTube |
 | [**delta-exchange-client**](https://pypi.org/project/delta-exchange-client/) | Async REST plus WebSocket client for Delta Exchange |
+| [**HARNet**](https://github.com/gopalparashar421/HARNet) | PyTorch implementation of the [HARNet](https://arxiv.org/abs/2205.07719) model |
 | [**pandas_ta**](https://github.com/gopalparashar421/pandas_ta) | Maintained fork — Pandas lift, optimizations, streaming |
 | [**agent-skills**](https://github.com/gopalparashar421/agent-skills) | Curated skills for Spec Driven Development |
 | [**TradingView awesome-list**](https://github.com/tradingview/awesome-tradingview/pull/26) | Approved contribution to official TradingView repo |
